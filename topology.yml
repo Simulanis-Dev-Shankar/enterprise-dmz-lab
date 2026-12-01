@@ -12,7 +12,6 @@ hosts:
     flavor: standard.medium
 routers:
   - name: edge-router
-    cidr: 10.10.1.0/24
     base_box:
       image: ubuntu-22.04
       mgmt_user: ubuntu
