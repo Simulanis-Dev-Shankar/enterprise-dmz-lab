@@ -1,5 +1,4 @@
 name: enterprise-dmz-lab
-description: "Two-subnet cyber range arena with edge router, web server, and internal DB"
 networks:
   - name: dmz-net
     cidr: 10.10.1.0/24
