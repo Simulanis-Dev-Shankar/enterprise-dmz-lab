@@ -2,18 +2,18 @@ name: enterprise-dmz-lab
 hosts:
   - name: web-server
     base_box:
-      image: ubuntu-22.04
+      image: debian-12-x86_64
       mgmt_user: ubuntu
     flavor: standard.medium
   - name: db-server
     base_box:
-      image: ubuntu-22.04
+      image: debian-12-x86_64
       mgmt_user: ubuntu
     flavor: standard.medium
 routers:
   - name: edge-router
     base_box:
-      image: ubuntu-22.04
+      image: debian-12-x86_64
       mgmt_user: ubuntu
     flavor: standard.small
 networks:
